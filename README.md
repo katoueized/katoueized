@@ -27,17 +27,17 @@ I'm currenlty working on myself.
   
 ## 🌐 Connect with me :
 <table><tr><td valign="top" width="33%">
-  
-<a href="https://linkedin.com/in/#" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
+
+<a href="https://x.com/#" target="_blank">
+<img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" alt="X" style="margin-bottom: 5px;" />
 </a>
 
 <a href="https://stackoverflow.com/users/#" target="_blank">
 <img src=https://img.shields.io/badge/stackoverflow-%23F28032.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white alt=stackoverflow style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://x.com/#" target="_blank">
-<img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" alt="X" style="margin-bottom: 5px;" />
+<a href="https://linkedin.com/in/#" target="_blank">
+<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
 </a>
 
 <a href="mailto:#" target="_blank">
